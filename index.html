@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="all">
+        <h1>Registration Form</h1>
+        <form action="insert_data.php" method="post">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+
+            <label>Gender:</label>
+            <div id="gender-group">
+                <input type="radio" name="gender" value="male" id="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" name="gender" value="female" id="female" required>
+                <label for="female">Female</label>
+            </div>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="number">Phone Number:</label>
+            <div id="phone-input-group">
+                <select name="phoneCode" required>
+                    <option selected hidden value="">Select Code</option>
+                    <option value="964">964</option>
+                    <option value="978">978</option>
+                    <option value="979">979</option>
+                    <option value="973">973</option>
+                    <option value="972">972</option>
+                    <option value="974">974</option>
+                </select>
+                <input type="number" id="number" name="phone_number" required>
+            </div>
+
+            <div id="button-container">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+            <p id="login-link">Already have an account? <a href="login.html">Login Here</a></p>
+        </form>
+    </div>
+</body>
+</html>
